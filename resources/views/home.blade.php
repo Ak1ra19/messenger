@@ -5,5 +5,5 @@
 @endsection    
 
 @section('content')
-    Главная страница
+    <h1>Главная страница</h1>
 @endsection 

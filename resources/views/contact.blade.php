@@ -7,16 +7,6 @@
 @section('content')
     <h1 class="container">Cтраница контактов</h1>
 
-    @if($errors->any())
-        <div class="alert alert-danger container">
-            <ul>
-                @foreach ($errors->all() as $error)
-                    <li>{{$error}}</li>
-                @endforeach    
-            </ul>    
-        </div>    
-    @endif
-
     <form action="{{ route('contact.submit') }}" method="POST" class="container">
         @csrf   
         <div class="form-group">

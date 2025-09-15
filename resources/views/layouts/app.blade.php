@@ -8,7 +8,10 @@
     <title>@yield('title')</title>
 </head>
 <body>
-    @include('inc.header')
-    @yield('content')
+<div class="container">
+        @include('inc.header')
+        @include('inc.messeges')
+        @yield('content')
+    </div>
 </body>
 </html>
