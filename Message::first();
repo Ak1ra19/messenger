@@ -1,0 +1,11 @@
+[90m= [39m[34;4mApp\Models\User[39;24m {#6025
+    [34mid[39m: [35m1[39m,
+    [34mname[39m: "[32mNyah Grimes[39m",
+    [34memail[39m: "[32mlavinia07@example.net[39m",
+    [34memail_verified_at[39m: "[32m2025-09-16 19:55:06[39m",
+    #[33mpassword[39m: "[32m$2y$12$j66KCUXHSLVuyy6jk8aBF.5kGpultJ4xwV3.WDnliXSVwz13QaLa.[39m",
+    #[33mremember_token[39m: "[32m3Nv45NHexy[39m",
+    [34mcreated_at[39m: "[32m2025-09-16 19:55:06[39m",
+    [34mupdated_at[39m: "[32m2025-09-16 19:55:06[39m",
+  }
+
